@@ -1,0 +1,9 @@
+node_modules/
+src/
+# original source bundle + loose profile (kept locally, not published)
+AS MEDIA - site (standalone).html
+/profile.png
+
+# stray exploration artifacts
+/bundle.js
+/template.html

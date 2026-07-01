@@ -1,0 +1,15 @@
+{
+  "name": "antonio-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AS MEDIA static landing page (dev tooling only; the deployed site is plain files under site/).",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "jsdom": "^25.0.1",
+    "vitest": "^2.1.8"
+  }
+}
